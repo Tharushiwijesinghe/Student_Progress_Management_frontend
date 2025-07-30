@@ -10,7 +10,6 @@ const Navbar = () => {
           <Link to="/" className="hover:text-gray-200">Home</Link>
           <Link to="/about" className="hover:text-gray-200">About</Link>
           <Link to="/contact" className="hover:text-gray-200">Contact</Link>
-          <Link to="/dashboard" className="hover:text-gray-200">Dashboard</Link>
         </div>
           <div className="space-x-2">
             <Link 

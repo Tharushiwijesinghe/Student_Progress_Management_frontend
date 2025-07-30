@@ -46,14 +46,14 @@ const Register = () => {
           </div>
           <button
             type="submit"
-            className="w-full bg-[#7338ad] text-white py-2 rounded hover:bg-[#0f0529] transition"
+            className="w-full bg-[#0f0529] text-white py-2 rounded hover:bg-[#7338ad] transition"
           >
             Register
           </button>
         </form>
         <p className="mt-4 text-sm text-center text-gray-600">
           Already have an account?{' '}
-          <Link to="/login" className="text-[#7338ad] hover:underline">
+          <Link to="/login" className="text-[#0f0529] hover:underline">
             Login
           </Link>
         </p>

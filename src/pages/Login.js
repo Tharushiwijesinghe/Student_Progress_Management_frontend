@@ -24,16 +24,19 @@ const Login = () => {
               placeholder="Enter your password"
             />
           </div>
-          <button
-            type="submit"
-            className="w-full bg-[#7338ad] text-white py-2 rounded hover:bg-[#0f0529] transition"
-          >
-            Login
-          </button>
+          <Link to={"/std-lec-view"} className="block mb-4 text-blue-600 hover:underline">
+            <button
+              type="submit"
+              className="w-full bg-[#0f0529] text-white py-2 rounded hover:bg-[#7338ad] transition"
+            >
+              Login
+            </button>
+          </Link>
+
         </form>
         <p className="mt-4 text-sm text-center text-gray-600">
           Don't have an account?{' '}
-          <Link to="/register" className="text-[#7338ad] hover:underline">
+          <Link to="/register" className="text-[#0f0529] hover:underline">
             Register
           </Link>
         </p>
